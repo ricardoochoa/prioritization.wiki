@@ -31,7 +31,7 @@ data("male_spatial")
 plot(male_spatial)
 ```
 
-![](Spatial-prioritization_files/figure-gfm/male_spatial-1.png)<!-- -->
+![](https://github.com/ricardoochoa/prioritization/blob/main/README_files/figure-gfm/male_spatial-1.png)<!-- -->
 
 As can be seen from the figure, the data frame contains isochrones (in
 minutes) to schools, hospitals, clinics, cultural (centers), government
@@ -104,7 +104,7 @@ male <- prioritization(x = male_spatial, config = male_config)
 plot(male["Index"])
 ```
 
-![](Spatial-prioritization_files/figure-gfm/plot_observe-1.png)<!-- -->
+![](https://github.com/ricardoochoa/prioritization/blob/main/README_files/figure-gfm/male_spatial-2.png)<!-- -->
 
 The map highlights, in yellow, areas that have overall better
 accessibility to urban services. That’s it. In just 10 lines of code you
