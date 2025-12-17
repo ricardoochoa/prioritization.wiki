@@ -1,6 +1,3 @@
-Spatial prioritization
-================
-
 ## Introduction
 
 This package was developed to assist in spatial and non-spatial
