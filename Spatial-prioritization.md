@@ -104,7 +104,7 @@ male <- prioritization(x = male_spatial, config = male_config)
 plot(male["Index"])
 ```
 
-![](https://github.com/ricardoochoa/prioritization/blob/main/README_files/figure-gfm/male_spatial-2.png)<!-- -->
+![](https://github.com/ricardoochoa/prioritization/blob/main/README_files/figure-gfm/plot_observe-1.png)<!-- -->
 
 The map highlights, in yellow, areas that have overall better
 accessibility to urban services. That’s it. In just 10 lines of code you
