@@ -1,5 +1,3 @@
-Non-spatial prioritization
-================
 
 ## Introduction
 
